@@ -1,0 +1,721 @@
+﻿<?xml version = "1.0" encoding = "utf-8" ?>
+
+<hibernate-mapping xmlns="urn:nhibernate-mapping-2.2" assembly="ORM" namespace="PTD.ORM">
+	<class name="User" table="[user]">
+		<id name="ID" column="[user_id]">
+			<generator class="native"/>
+		</id>
+		<property name="Salutation" column="[salutation]"/>
+		<property name="FirstName" column="[first_name]"/>
+		<property name="LastName" column="[last_name]"/>
+		<property name="Gender" column="[gender]"/>
+		<property name="Company" column="[company]"/>
+		<property name="Email" column="[email]"/>
+		<property name="Password" column="[password]"/>
+		<property name="FirmID" column="[firm_id]"/>
+		<property name="UserTypeID" column="[user_type_id]"/>
+		<property name="JobTitle" column="[job_title]"/>
+		<property name="DateOfBirth" column="[date_of_birth]"/>
+		<property name="HomePhone" column="[home_phone]"/>
+		<property name="MobilePhone" column="[mobile_phone]"/>
+		<property name="Fax" column="[fax]"/>
+		<property name="CreatedAt" column="[created_at]"/>
+		<property name="IndActive" column="[ind_active]"/>
+		<property name="ResetGuid" column="[reset_guid]"/>
+		<property name="ResetCreated" column="[reset_created]"/>
+	</class>
+
+	<class name="State" table="[L_state]">
+		<id name="StateID" column="[state_id]">
+			<generator class="native"/>
+		</id>
+		<property name="StateAbbrev" column="[state_abbrev]"/>
+		<property name="StateName" column="[state_name]"/>
+	</class>
+
+	<class name="PropertyClass" table="[L_property_class]">
+		<id name="ClassID" column="[class_id]">
+			<generator class="native"/>
+		</id>
+		<property name="Class" column="[class]"/>
+		<property name="ClassDesc" column="[class_desc]"/>
+		<property name="Loa" column="[loa]"/>
+	</class>
+
+	<class name="Property" table="[property]">
+		<id name="PropertyID" column="[property_id]">
+			<generator class="native"/>
+		</id>
+		<property name="Pin" column="[pin]"/>
+		<property name="HouseNumber" column="[house_number]"/>
+		<property name="StreetDirection" column="[street_direction]"/>
+		<property name="StreetName" column="[street_name]"/>
+		<property name="StreetDesignation" column="[street_designation]"/>
+		<property name="Apartment" column="[apartment]"/>
+		<property name="City" column="[city]"/>
+		<property name="StateID" column="[state_id]"/>
+		<property name="ZipCode" column="[zip_code]"/>
+		<property name="CountyID" column="[county_id]"/>
+		<property name="Longitude" column="[longitude]"/>
+		<property name="Latitude" column="[latitude]"/>
+		<property name="ImageFile" column="[Image_file]"/>
+		<property name="ClassID" column="[class_id]"/>
+		<property name="TownID" column="[town_id]"/>
+		<property name="NeighborhoodID" column="[neighborhood_id]"/>
+		<property name="Volume" column="[volume]"/>
+		<property name="AptDesc" column="[apt_desc]"/>
+		<property name="TaxCode" column="[tax_code]"/>
+		<property name="ResType" column="[res_type]"/>
+		<property name="IndLandmark" column="[ind_landmark]"/>
+		<property name="IndMulti" column="[ind_multi]"/>
+		<property name="IndProrate" column="[ind_prorate]"/>
+		<property name="IndPartial" column="[ind_partial]"/>
+		<property name="IndBoard" column="[ind_board]"/>
+		<property name="HomeImpYear" column="[home_imp_year]"/>
+		<property name="IndOpenSpace" column="[ind_open_space]"/>
+		<property name="IndUnique" column="[ind_unique]"/>
+		<property name="BldgUse" column="[bldg_use]"/>
+		<property name="IndDivision" column="[ind_division]"/>
+		<property name="DivisionYear" column="[division_year]"/>
+		<property name="DivisionTrans" column="[division_trans]"/>
+		<property name="AppealCount" column="[appeal_count]"/>
+		<property name="CommUnits" column="[comm_units]"/>
+		<property name="ConstructionID" column="[construction_id]"/>
+		<property name="FullBaths" column="[full_baths]"/>
+		<property name="HalfBaths" column="[half_baths]"/>
+		<property name="BasementID" column="[basement_id]"/>
+		<property name="AtticID" column="[attic_id]"/>
+		<property name="IndCentralAir" column="[ind_central_air]"/>
+		<property name="Fireplaces" column="[fireplaces]"/>
+		<property name="Age" column="[age]"/>
+		<property name="BuildingSF" column="[building_sf]"/>
+		<property name="LandSF" column="[land_sf]"/>
+		<property name="TotalCommBuildingSF" column="[total_comm_building_sf]"/>
+		<property name="TotalUnits" column="[total_units]"/>
+		<property name="IndDeleted" column="[ind_deleted]"/>
+		<property name="ResstypeID" column="[resstype_id]"/>
+		<property name="BldgUseID" column="[bldg_use_id]"/>
+		<property name="GaragetypeID" column="[garagetype_id]"/>
+		<property name="GooglePlaceID" column="[google_placeid]"/>
+	</class>
+	
+	<!-- Mapping for L_external_const table -->
+	<class name="LExternalConst" table="L_external_const">
+		<id name="ConstructionId" column="construction_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Construction" column="construction" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for L_neighborhood table -->
+	<class name="LNeighborhood" table="L_neighborhood">
+		<id name="NeighborhoodId" column="neighborhood_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="TownshipId" column="township_id" type="int" not-null="true" />
+		<property name="NeighborhoodCode" column="neighborhood_code" type="string" length="50" />
+		<property name="NorthBoundry" column="north_boundry" type="string" length="2000" />
+		<property name="SouthBoundry" column="south_boundry" type="string" length="2000" />
+		<property name="EastBoundry" column="east_boundry" type="string" length="2000" />
+		<property name="WestBoundry" column="west_boundry" type="string" length="2000" />
+	</class>
+
+	<!-- Mapping for L_township table -->
+	<class name="LTownship" table="L_township">
+		<id name="TownshipId" column="township_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="TownshipName" column="township_name" type="string" length="250" not-null="true" />
+		<property name="TriennialId" column="triennial_id" type="int" />
+		<property name="LastUpdated" column="last_updated" type="datetime" />
+		<property name="Md5sum" column="md5sum" type="string" length="250" />
+		<property name="FilePath" column="file_path" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for address table -->
+	<class name="Address" table="address">
+		<id name="AddressId" column="address_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Address1" column="address_1" type="string" length="250" not-null="true" />
+		<property name="Address2" column="address_2" type="string" length="250" />
+		<property name="City" column="city" type="string" length="250" not-null="true" />
+		<property name="StateId" column="state_id" type="int" not-null="true" />
+		<property name="County" column="county" type="string" length="250" />
+		<property name="PostalCode" column="postal_code" type="string" length="40" />
+		<property name="CountryId" column="country_id" type="int" />
+	</class>
+
+	<!-- Mapping for appeal table -->
+	<class name="Appeal" table="appeal">
+		<id name="AppealId" column="appeal_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="AgencyId" column="agency_id" type="int" not-null="true" />
+		<property name="Year" column="year" type="int" />
+		<property name="StatusId" column="status_id" type="int" />
+		<property name="RequestedAmount" column="requested_amount" type="float" />
+		<property name="DocketNumber" column="docket_number" type="string" length="50" />
+		<property name="ResultAmount" column="result_amount" type="float" />
+		<property name="ResultDetermination" column="result_determination" type="string" />
+		<property name="ResultId" column="result_id" type="int" />
+		<property name="ReasonId" column="reason_id" type="int" />
+		<property name="PinResult" column="pin_result" type="string" length="250" />
+		<property name="ResultDate" column="result_date" type="datetime" />
+		<property name="CreatedAt" column="created_at" type="datetime" />
+		<property name="ModifiedAt" column="modified_at" type="datetime" />
+		<property name="UserId" column="user_id" type="int" />
+		<property name="IndActive" column="ind_active" type="bool" not-null="true" />
+	</class>
+
+	<!-- Mapping for appeal_firm table -->
+	<class name="AppealFirm" table="appeal_firm">
+		<id name="FirmId" column="firm_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="FirmName" column="firm_name" type="string" length="500" not-null="true" />
+		<property name="AddressId" column="address_id" type="int" not-null="true" />
+		<property name="PrimaryContactId" column="primary_contact_id" type="int" />
+	</class>
+
+	<!-- Mapping for attorney table -->
+	<class name="Attorney" table="attorney">
+		<id name="AttorneyId" column="attorney_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="UserId" column="user_id" type="int" not-null="true" />
+		<property name="FirmId" column="firm_id" type="int" not-null="true" />
+		<property name="AttorneyCode" column="attorney_code" type="string" length="250" />
+		<property name="IndActive" column="ind_active" type="bool" not-null="true" />
+	</class>
+
+	<!-- Mapping for CCAODetail table -->
+	<class name="CCAODetail" table="CCAODetail">
+		<id name="DetailId" column="detail_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="RecType" column="RecType" type="string" length="10" />
+		<property name="PIN" column="PIN" type="float" not-null="true" />
+		<property name="DTMLTCD" column="DT_MLT_CD" type="float" />
+		<property name="DTTP" column="DT_TP" type="int" />
+		<property name="DTCD" column="DT_CD" type="int" />
+		<property name="DTDC" column="DT_DC" type="int" />
+		<property name="DTUnitMeasure" column="DT_UNIT_MEASURE" type="string" length="25" />
+		<property name="DTClass" column="DT_CLASS" type="string" length="5" />
+		<property name="DTCDU" column="DT_CDU" type="string" length="20" />
+		<property name="DTFTFTAR" column="DT_FT_FT_AR" type="float" />
+		<property name="DTDepth" column="DT_DEPTH" type="float" />
+		<property name="DTUnitPrice" column="DT_UNIT_PRICE" type="float" />
+		<property name="DTDepthFac" column="DT_DEPTH_FAC" type="float" />
+		<property name="DTCNRFac" column="DT_CNR_FAC" type="float" />
+		<property name="DTEXCNRFac" column="DT_EXCNR_FAC" type="float" />
+		<property name="DTReproCost" column="DT_REPRO_COST" type="float" />
+		<property name="DTYear" column="DT_YEAR" type="int" />
+		<property name="DTAge" column="DT_AGE" type="int" />
+		<property name="DTEILvl" column="DT_EI_LVL" type="float" />
+		<property name="DTPERAss" column="DT_PER_ASS" type="float" />
+		<property name="DTRELPar" column="DT_REL_PAR" type="float" />
+		<property name="DTTotVal" column="DT_TOT_VAL" type="int" />
+		<property name="DTKeyPin" column="DT_KEY_PIN" type="float" />
+		<property name="DTSC" column="DT_SC" type="string" length="10" />
+		<property name="DTAssValDet" column="DT_ASS_VAL_DET" type="float" />
+		<property name="DTMarket" column="DT_MARKET" type="float" />
+		<property name="DTTown" column="DT_TOWN" type="float" />
+	</class>
+
+	<!-- Mapping for county_triennial table -->
+	<class name="CountyTriennial" table="county_triennial">
+		<id name="TriennialId" column="triennial_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="TriAbbrev" column="tri_abbrev" type="string" length="25" not-null="true" />
+		<property name="TriYear" column="tri_year" type="int" not-null="true" />
+	</class>
+
+	<!-- Mapping for discount_code table -->
+	<class name="DiscountCode" table="discount_code">
+		<id name="DiscountCodeId" column="discount_code_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="DiscountCode" column="discount_code" type="string" length="50" />
+		<property name="DiscountAmount" column="discount_amount" type="float" />
+	</class>
+
+	<!-- Mapping for document table -->
+	<class name="Document" table="document">
+		<id name="DocumentId" column="document_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="DocumentTypeId" column="document_type_id" type="int" />
+		<property name="DocumentPath" column="document_path" type="string" length="1000" />
+		<property name="DocumentTitle" column="document_title" type="string" length="200" />
+		<property name="UserId" column="user_id" type="int" not-null="true" />
+		<property name="IndActive" column="ind_active" type="bool" />
+	</class>
+
+	<!-- Mapping for exemption table -->
+	<class name="Exemption" table="exemption">
+		<id name="ExemptionId" column="exemption_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="TypeId" column="type_id" type="int" not-null="true" />
+		<property name="StatusId" column="status_id" type="int" />
+		<property name="ExemptionYear" column="exemption_year" type="int" not-null="true" />
+		<property name="EAV" column="eav" type="float" />
+	</class>
+
+	<class name="Invoice" table="invoice">
+		<id name="InvoiceId" column="invoice_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="InvoiceNumber" column="invoice_number" type="string" length="50" />
+		<property name="InvoiceAmount" column="invoice_amount" type="string" length="10" />
+		<property name="DiscountCodeId" column="discount_code_id" type="string" length="10" />
+	</class>
+
+	<!-- Mapping for L_appeal_reason table -->
+	<class name="LAppealReason" table="L_appeal_reason">
+		<id name="ReasonId" column="reason_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="ReasonDesc" column="reason_desc" type="string" length="3000" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_appeal_result table -->
+	<class name="LAppealResult" table="L_appeal_result">
+		<id name="ResultId" column="result_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Result" column="result" type="string" length="500" />
+	</class>
+
+	<!-- Mapping for L_appeal_status table -->
+	<class name="LAppealStatus" table="L_appeal_status">
+		<id name="StatusId" column="status_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="StatusDesc" column="status_desc" type="string" length="1000" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_attic table -->
+	<class name="LAttic" table="L_attic">
+		<id name="AtticId" column="attic_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Attic" column="attic" type="string" length="250" />
+		<property name="AtticDesc" column="attic_desc" type="string" length="2000" />
+	</class>
+
+	<!-- Mapping for L_basement table -->
+	<class name="LBasement" table="L_basement">
+		<id name="BasementId" column="basement_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Basement" column="basement" type="string" length="250" />
+		<property name="BasementDesc" column="basement_desc" type="string" length="2000" />
+	</class>
+
+	<!-- Mapping for L_bldg_use table -->
+	<class name="LBldgUse" table="L_bldg_use">
+		<id name="BldgUseId" column="bldg_use_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="BldgUse" column="bldg_use" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for L_CDU table -->
+	<class name="LCDU" table="L_CDU">
+		<id name="CduId" column="cdu_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Cdu" column="cdu" type="string" length="50" not-null="true" />
+		<property name="CduDesc" column="cdu_desc" type="string" length="2000" />
+	</class>
+
+	<!-- Mapping for L_CoE_reasons table -->
+	<class name="LCoEReasons" table="L_CoE_reasons">
+		<id name="CoeReasonId" column="coe_reason_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="CoeReasonCode" column="coe_reason_code" type="string" length="50" not-null="true" />
+		<property name="CoeReason" column="coe_reason" type="string" length="2000" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_CoE_status table -->
+	<class name="LCoEStatus" table="L_CoE_status">
+		<id name="CoeStatusId" column="coe_status_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="CoeStatusDesc" column="coe_status_desc" type="string" length="2000" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_CoE_types table -->
+	<class name="LCoETypes" table="L_CoE_types">
+		<id name="CoeTypeId" column="coe_type_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="CoeTypeCode" column="coe_type_code" type="string" length="50" not-null="true" />
+		<property name="CoeTypeDesc" column="coe_type_desc" type="string" length="2000" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_country table -->
+	<class name="LCountry" table="L_country">
+		<id name="CountryId" column="country_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="CountryAbbrev" column="country_abbrev" type="string" length="25" not-null="true" />
+		<property name="CountryName" column="country_name" type="string" length="250" not-null="true" />
+		<property name="CountryFullName" column="country_full_name" type="string" length="1000" />
+		<property name="Alpha2" column="alpha_2" type="string" length="2" />
+		<property name="Alpha3" column="alpha_3" type="string" length="3" />
+		<property name="NumericCode" column="numeric_code" type="int" />
+		<property name="InternetTld" column="internet_tld" type="string" length="10" />
+	</class>
+
+	<!-- Mapping for L_county table -->
+	<class name="LCounty" table="L_county">
+		<id name="CountyId" column="county_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="County" column="county" type="string" length="250" />
+		<property name="StateId" column="state_id" type="int" />
+	</class>
+
+	<!-- Mapping for L_deed_code table -->
+	<class name="LDeedCode" table="L_deed_code">
+		<id name="CodeId" column="code_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="DeedCode" column="deed_code" type="string" length="20" />
+		<property name="DeedDesc" column="deed_desc" type="string" length="2000" />
+	</class>
+
+	<!-- Mapping for L_document_type table -->
+	<class name="LDocumentType" table="L_document_type">
+		<id name="DocumentTypeId" column="document_type_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="DocumentType" column="document_type" type="string" length="250" />
+		<property name="IndGenerated" column="ind_generated" type="bool" />
+		<property name="IndTemplate" column="ind_template" type="bool" />
+		<property name="IndGlobal" column="ind_global" type="bool" />
+		<property name="IndActive" column="ind_active" type="bool" />
+	</class>
+	<!-- Mapping for L_DT_ALT_CDU table -->
+	<class name="LDTAltCDU" table="L_DT_ALT_CDU">
+		<id name="AltCDUId" column="ALT_CDU_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="AltCDU" column="ALT_CDU" type="string" length="10" not-null="true" />
+		<property name="AltCDUDesc" column="ALT_CDU_desc" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for L_DT_CD table -->
+	<class name="LDTCD" table="L_DT_CD">
+		<id name="CDId" column="CD_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="CDDesc" column="CD_desc" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for L_DT_CDU table -->
+	<class name="LDTCDU" table="L_DT_CDU">
+		<id name="CDUId" column="CDU_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="CDU" column="CDU" type="string" length="10" />
+		<property name="CDUDesc" column="CDU_desc" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for L_equalizer table -->
+	<class name="LEqualizer" table="L_equalizer">
+		<id name="Id" column="id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Year" column="year" type="int" not-null="true" />
+		<property name="Equalizer" column="equalizer" type="float" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_exemption_status table -->
+	<class name="LExemptionStatus" table="L_exemption_status">
+		<id name="StatusId" column="status_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="StatusDesc" column="status_desc" type="string" length="500" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_exemption_type table -->
+	<class name="LExemptionType" table="L_exemption_type">
+		<id name="TypeId" column="type_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="ExemptionType" column="exemption_type" type="string" length="150" not-null="true" />
+		<property name="ExemptionTypeDesc" column="exemption_type_desc" type="string" />
+	</class>
+
+	<!-- Mapping for L_filing_agency table -->
+	<class name="LFilingAgency" table="L_filing_agency">
+		<id name="AgencyId" column="agency_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="AgencyName" column="agency_name" type="string" length="250" not-null="true" />
+		<property name="IndActive" column="ind_active" type="bool" />
+	</class>
+
+	<!-- Mapping for L_garage table -->
+	<class name="LGarage" table="L_garage">
+		<id name="GarageId" column="garage_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="GarageDesc" column="garage_desc" type="string" length="200" />
+	</class>
+
+	<!-- Mapping for L_image_source table -->
+	<class name="LImageSource" table="L_image_source">
+		<id name="SourceId" column="source_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Source" column="source" type="string" length="250" not-null="true" />
+	</class>
+
+	<!-- Mapping for L_restype table -->
+	<class name="LRestype" table="L_restype">
+		<id name="RestypeId" column="restype_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Restype" column="restype" type="string" length="10" not-null="true" />
+		<property name="RestypeDesc" column="restype_desc" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for L_SPLFLG table -->
+	<class name="LSPLFLG" table="L_SPLFLG">
+		<id name="SPLFLGId" column="SPLFLG_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="SPLFLG" column="SPLFLG" type="string" length="2" not-null="true" />
+		<property name="SPLFLGDesc" column="SPLFLG_desc" type="string" length="250" />
+	</class>
+
+	<!-- Mapping for L_taxcode table -->
+	<class name="LTaxcode" table="L_taxcode">
+		<id name="TaxcodeId" column="taxcode_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Taxcode" column="taxcode" type="int" />
+		<property name="Year" column="year" type="int" />
+		<property name="TaxcodeRate" column="taxcode_rate" type="float" />
+	</class>
+
+	<!-- Mapping for L_user_type table -->
+	<class name="LUserType" table="L_user_type">
+		<id name="UserTypeId" column="user_type_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="UserType" column="user_type" type="string" length="150" not-null="true" />
+		<property name="UserTypeDesc" column="user_type_desc" type="string" length="500" />
+		<property name="IndActive" column="ind_active" type="bool" not-null="true" />
+	</class>
+	<!-- Mapping for login_track table -->
+	<class name="LoginTrack" table="login_track">
+		<id name="LoginId" column="login_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="UserId" column="user_id" type="int" not-null="true" />
+		<property name="SessionId" column="session_id" type="string" length="200" not-null="true" />
+		<property name="LoginTime" column="login_time" type="datetime" not-null="true" />
+		<property name="IndActive" column="ind_active" type="bool" not-null="true" />
+	</class>
+
+	<!-- Mapping for message table -->
+	<class name="Message" table="message">
+		<id name="MessageId" column="message_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="FromId" column="from_id" type="int" not-null="true" />
+		<property name="ToId" column="to_id" type="int" not-null="true" />
+		<property name="Subject" column="subject" type="string" />
+		<property name="Body" column="body" type="text" not-null="true" />
+		<property name="CreatedAt" column="created_at" type="datetime" not-null="true" />
+		<property name="IndActive" column="ind_active" type="bool" not-null="true" />
+	</class>
+
+	<!-- Mapping for mtm_appeal2comparable table -->
+	<class name="MtmAppeal2Comparable" table="mtm_appeal2comparable">
+		<id name="MtmId" column="mtm_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="AppealId" column="appeal_id" type="int" not-null="true" />
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="Priority" column="priority" type="int" not-null="true" />
+		<property name="IndAuto" column="ind_auto" type="bool" not-null="true" />
+		<property name="IndOverride" column="ind_override" type="bool" not-null="true" />
+		<property name="UserId" column="user_id" type="int" />
+		<property name="DateAdded" column="date_added" type="datetime" />
+		<property name="LandAv" column="land_av" type="float" />
+		<property name="BuildingAv" column="building_av" type="float" />
+		<property name="TotalAv" column="total_av" type="float" />
+	</class>
+
+	<!-- Mapping for mtm_attorney2property table -->
+	<class name="MtmAttorney2Property" table="mtm_attorney2property">
+		<id name="MtmId" column="mtm_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="AttorneyId" column="attorney_id" type="int" not-null="true" />
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="CreatedAt" column="created_at" type="datetime" />
+		<property name="IndActive" column="ind_active" type="string" length="10" />
+	</class>
+
+	<!-- Mapping for mtm_document2property table -->
+	<class name="MtmDocument2Property" table="mtm_document2property">
+		<id name="MtmId" column="mtm_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="DocumentId" column="document_id" type="int" not-null="true" />
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="DateActive" column="date_active" type="datetime" />
+		<property name="DateModified" column="date_modified" type="datetime" />
+		<property name="DateInactive" column="date_inactive" type="datetime" />
+		<property name="SaleId" column="sale_id" type="string" length="10" />
+		<property name="IndActive" column="ind_active" type="bool" />
+		<property name="CreatedAt" column="created_at" type="datetime" />
+		<property name="UpdatedAt" column="updated_at" type="datetime" />
+		<property name="UserId" column="user_id" type="int" />
+	</class>
+
+	<!-- Mapping for mtm_user2property table -->
+	<class name="MtmUser2Property" table="mtm_user2property">
+		<id name="MtmId" column="mtm_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="UserId" column="user_id" type="int" not-null="true" />
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="DateActive" column="date_active" type="datetime" />
+		<property name="DateInactive" column="date_inactive" type="datetime" />
+		<property name="SaleId" column="sale_id" type="string" length="10" />
+		<property name="IndActive" column="ind_active" type="bool" />
+		<property name="CreatedAt" column="created_at" type="datetime" />
+		<property name="UpdatedAt" column="updated_at" type="datetime" />
+	</class>
+
+	<!-- Mapping for payment table -->
+	<class name="Payment" table="payment">
+		<id name="PaymentId" column="payment_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="InvoiceId" column="invoice_id" type="int" />
+		<property name="PaymentAmount" column="payment_amount" type="float" />
+		<property name="PaymentDate" column="payment_date" type="datetime" />
+		<property name="Memo" column="memo" type="string" />
+	</class>
+
+	<!-- Mapping for pinlookup table -->
+	<class name="PinLookup" table="pinlookup">
+		<id name="PropertyId" column="property_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="StringPin" column="stringpin" type="string" length="14" />
+		<property name="Pin" column="pin" type="float" />
+		<property name="FormatPin" column="formatpin" type="string" length="18" />
+	</class>
+
+	<!-- Mapping for pinmap table -->
+	<class name="PinMap" table="pinmap">
+		<id name="Pin" column="pin" type="float">
+			<generator class="native" />
+		</id>
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+	</class>
+	<!-- Mapping for property_assessment table -->
+	<class name="PropertyAssessment" table="property_assessment">
+		<id name="AssessmentId" column="assessment_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="Pass" column="pass" type="int" not-null="true" />
+		<property name="Year" column="year" type="int" not-null="true" />
+		<property name="Land" column="land" type="float" not-null="true" />
+		<property name="Building" column="building" type="float" not-null="true" />
+		<property name="Total" column="total" type="float" />
+	</class>
+
+	<!-- Mapping for property_CoE table -->
+	<class name="PropertyCoE" table="property_CoE">
+		<id name="CoeId" column="coe_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="CoeNumber" column="coe_number" type="int" />
+		<property name="Year" column="year" type="int" not-null="true" />
+		<property name="CoeTypeId" column="coe_type_id" type="int" />
+		<property name="CoeStatusId" column="coe_status_id" type="int" />
+		<property name="CoeReasonId" column="coe_reason_id" type="int" />
+	</class>
+
+	<!-- Mapping for property_image table -->
+	<class name="PropertyImage" table="property_image">
+		<id name="ImageId" column="image_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="RelPath" column="rel_path" type="string" length="2500" />
+		<property name="AbsPath" column="abs_path" type="string" length="2500" />
+		<property name="Priority" column="priority" type="int" />
+		<property name="SourceId" column="source_id" type="int" />
+		<property name="IndActive" column="ind_active" type="bool" />
+	</class>
+
+	<!-- Mapping for property_sale table -->
+	<class name="PropertySale" table="property_sale">
+		<id name="SaleId" column="sale_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="PropertyId" column="property_id" type="int" not-null="true" />
+		<property name="IndMulti" column="ind_multi" type="bool" not-null="true" />
+		<property name="DeedCodeId" column="deed_code_id" type="int" />
+		<property name="DeedType" column="deed_type" type="float" />
+		<property name="SaleName" column="sale_name" type="string" length="300" />
+		<property name="SaleDate" column="sale_date" type="datetime" />
+		<property name="SaleAmount" column="sale_amount" type="float" />
+	</class>
+
+	<!-- Mapping for session_track table -->
+	<class name="SessionTrack" table="session_track">
+		<id name="PageId" column="page_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="SessionId" column="session_id" type="string" length="200" />
+		<property name="PageVisit" column="page_visit" type="string" length="2000" />
+		<property name="IndFormSubmission" column="ind_form_submission" type="bool" />
+		<property name="PageLoadTime" column="page_load_time" type="datetime" />
+		<property name="Querystring" column="querystring" type="string" />
+		<property name="Formdata" column="formdata" type="string" />
+	</class>
+
+	<!-- Mapping for TaxCodeAgencyRate table -->
+	<class name="TaxCodeAgencyRate" table="TaxCodeAgencyRate">
+		<id name="Id" column="ID" type="int">
+			<generator class="native" />
+		</id>
+		<property name="Taxcode" column="Taxcode" type="string" length="255" />
+		<property name="Agency" column="Agency" type="string" length="255" />
+		<property name="AgencyName" column="Agency Name" type="string" length="255" />
+		<property name="AgencyRate" column="AgencyRate" type="float" />
+		<property name="TaxcodeRate" column="TaxcodeRate" type="float" />
+	</class>
+
+	<!-- Mapping for user_prefs table -->
+	<class name="UserPrefs" table="user_prefs">
+		<id name="UserId" column="user_id" type="int">
+			<generator class="native" />
+		</id>
+		<property name="ImageFile" column="image_file" type="string" length="500" />
+		<property name="IndOptOut" column="ind_opt_out" type="bool" />
+		<property name="IndDoNotContact" column="ind_do_not_contact" type="bool" />
+		<property name="PrimaryContactMethod" column="primary_contact_method" type="int" />
+	</class>
+
+</hibernate-mapping>

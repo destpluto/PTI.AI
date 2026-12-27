@@ -1,0 +1,162 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4546CCB3-8B28-4E53-946A-A50D0B5530B6}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>PTD.ORM</RootNamespace>
+    <AssemblyName>PTD.ORM</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">..\</SolutionDir>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="LumenWorks.Framework.IO, Version=4.0.0.0, Culture=neutral, PublicKeyToken=5ad3ea2f85776344, processorArchitecture=MSIL">
+      <HintPath>..\..\..\packages\LumenWorksCsvReader.4.0.0\lib\net461\LumenWorks.Framework.IO.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="DataObjects\Implementation\zCtSqlParameter.cs" />
+    <Compile Include="DataObjects\Implementation\dsPropTaxData_BaseData.cs" />
+    <Compile Include="DataObjects\Implementation\dsPropTaxData_TxConnectionProvider.cs" />
+    <Compile Include="DataObjects\Implementation\DataCriterion.cs" />
+    <Compile Include="DataObjects\Implementation\dsPropTaxData_ConfigWrapper.cs" />
+    <Compile Include="DataObjects\Implementation\DAOAddress.cs" />
+    <Compile Include="DataObjects\Implementation\DAOAppeal.cs" />
+    <Compile Include="DataObjects\Implementation\DAOAppealFirm.cs" />
+    <Compile Include="DataObjects\Implementation\DAOAttorney.cs" />
+    <Compile Include="DataObjects\Implementation\DAOCCAODetail.cs" />
+    <Compile Include="DataObjects\Implementation\DAOCCAOHeader.cs" />
+    <Compile Include="DataObjects\Implementation\DAOCountyTriennial.cs" />
+    <Compile Include="DataObjects\Implementation\DAODiscountCode.cs" />
+    <Compile Include="DataObjects\Implementation\DAODocument.cs" />
+    <Compile Include="DataObjects\Implementation\DAOExemption.cs" />
+    <Compile Include="DataObjects\Implementation\DAOInvoice.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLAppealReason.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLAppealStatus.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLCdu.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLCoEReasons.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLCoEStatus.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLCoETypes.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLCountry.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLDeedCode.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLExemptionStatus.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLExemptionType.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLExternalConst.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLImageSource.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLNeighborhood.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLPropertyClass.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLState.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLTownship.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLUserType.cs" />
+    <Compile Include="DataObjects\Implementation\DAOLoginTrack.cs" />
+    <Compile Include="DataObjects\Implementation\DAOMessage.cs" />
+    <Compile Include="DataObjects\Implementation\DAOMtmAppeal2comparable.cs" />
+    <Compile Include="DataObjects\Implementation\DAOMtmAttorney2property.cs" />
+    <Compile Include="DataObjects\Implementation\DAOMtmUser2property.cs" />
+    <Compile Include="DataObjects\Implementation\DAOPayment.cs" />
+    <Compile Include="DataObjects\Implementation\DAOProperty.cs" />
+    <Compile Include="DataObjects\Implementation\DAOPropertyAssessment.cs" />
+    <Compile Include="DataObjects\Implementation\DAOPropertyCoE.cs" />
+    <Compile Include="DataObjects\Implementation\DAOPropertyImage.cs" />
+    <Compile Include="DataObjects\Implementation\DAOPropertySale.cs" />
+    <Compile Include="DataObjects\Implementation\DAOSessionTrack.cs" />
+    <Compile Include="DataObjects\Implementation\DAOUser.cs" />
+    <Compile Include="DataObjects\Implementation\DAOUserPrefs.cs" />
+    <Compile Include="DataObjects\Interfaces\IDataCriterion.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOAddress.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOAppeal.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOAppealFirm.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOAttorney.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOCCAODetail.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOCCAOHeader.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOCountyTriennial.cs" />
+    <Compile Include="BusinessObjects\Implementation\BODiscountCode.cs" />
+    <Compile Include="BusinessObjects\Implementation\BODocument.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOExemption.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOInvoice.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLAppealReason.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLAppealStatus.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLCdu.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLCoEReasons.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLCoEStatus.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLCoETypes.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLCountry.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLDeedCode.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLExemptionStatus.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLExemptionType.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLExternalConst.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLImageSource.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLNeighborhood.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLPropertyClass.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLState.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLTownship.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLUserType.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOLoginTrack.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOMessage.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOMtmAppeal2comparable.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOMtmAttorney2property.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOMtmUser2property.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOPayment.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOProperty.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOPropertyAssessment.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOPropertyCoE.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOPropertyImage.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOPropertySale.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOSessionTrack.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOUser.cs" />
+    <Compile Include="BusinessObjects\Implementation\BOUserPrefs.cs" />
+    <Compile Include="BusinessObjects\Implementation\dsPropTaxData_BaseBusiness.cs" />
+    <Compile Include="BusinessObjects\Implementation\Criteria.cs" />
+    <Compile Include="BusinessObjects\Implementation\CriteriaExpression.cs" />
+    <Compile Include="BusinessObjects\Interfaces\IQueryableCollection.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Vars\Vars.csproj">
+      <Project>{4d12319a-fe7d-4f34-9a75-4006868c9a8d}</Project>
+      <Name>Vars</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
