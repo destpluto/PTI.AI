@@ -147,7 +147,7 @@ namespace CCAO_Data_Load
             {
                 //Let's lowercase the filenames for consistency
                 foreach (FileInfo zipfile in basedi.GetFiles())
-                    if (zipfile.Name != zipfile.Name.ToLower() && zipfile.Extension.ToLower() == "zip")
+                    if (zipfile.Name != zipfile.Name.ToLower() && zipfile.Extension.ToLower() == ".zip")
                         File.Move(zipfile.FullName, zipfile.FullName.ToLower());
 
                 Console.WriteLine("Download Complete");
@@ -245,13 +245,10 @@ namespace CCAO_Data_Load
                 return;
             // Get MD5 log and compare to database
             DAOLTownship town = (DAOLTownship)DAOLTownship.SelectOne(township.TownshipID);
-            try
-            {
-                if (town.Md5sum == md5Sum)
-                    return;
-            }
-            catch { }
+            // Compute the zip's hash now that we know the file exists, then compare against the DB record
             md5Sum = PTD.Helpers.MD5Util.MD5hashFile(zipFileName);
+            if (town != null && town.Md5sum == md5Sum)
+                return;
 
 
             // check directories
@@ -529,7 +526,7 @@ namespace CCAO_Data_Load
             string retVal = "";
             if (cell != null && cell.Value != null && cell.Value.ToString() != null)
                 retVal = cell.Value.ToString();
-            if (retVal.Length < 200)
+            if (retVal.Length >= 200)
                 retVal = retVal.Substring(0, 199);
             return retVal;
         }

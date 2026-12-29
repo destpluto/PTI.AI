@@ -238,7 +238,7 @@
 		<id name="DiscountCodeId" column="discount_code_id" type="int">
 			<generator class="native" />
 		</id>
-		<property name="DiscountCode" column="discount_code" type="string" length="50" />
+		<property name="Code" column="discount_code" type="string" length="50" />
 		<property name="DiscountAmount" column="discount_amount" type="float" />
 	</class>
 
