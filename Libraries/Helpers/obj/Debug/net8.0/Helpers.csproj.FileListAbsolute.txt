@@ -1,0 +1,17 @@
+/home/cliff/solutions/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.csproj.AssemblyReference.cache
+/home/cliff/solutions/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.GeneratedMSBuildEditorConfig.editorconfig
+/home/cliff/solutions/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.AssemblyInfoInputs.cache
+/home/cliff/solutions/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.AssemblyInfo.cs
+/home/cliff/solutions/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.csproj.CoreCompileInputs.cache
+/home/cliff/solutions/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.csproj.AssemblyReference.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.GeneratedMSBuildEditorConfig.editorconfig
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.AssemblyInfoInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.AssemblyInfo.cs
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.csproj.CoreCompileInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/bin/Debug/net8.0/Helpers.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/bin/Debug/net8.0/Helpers.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/refint/Helpers.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Helpers/obj/Debug/net8.0/Helpers.pdb

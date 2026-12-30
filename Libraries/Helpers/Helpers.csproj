@@ -13,6 +13,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Vars\Vars.csproj" />
+    <ProjectReference Include="..\ORM\ORM.csproj" />
   </ItemGroup>
 
 

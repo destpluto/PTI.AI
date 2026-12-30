@@ -1,0 +1,12 @@
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/bin/Release/net8.0/Vars.deps.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/bin/Release/net8.0/Vars.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/bin/Release/net8.0/Vars.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/Vars.GeneratedMSBuildEditorConfig.editorconfig
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/Vars.AssemblyInfoInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/Vars.AssemblyInfo.cs
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/Vars.csproj.CoreCompileInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/Vars.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/Vars.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/refint/Vars.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/Vars.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/Release/net8.0/ref/Vars.dll

@@ -1,0 +1,12 @@
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/bin/Debug/net8.0/Data Grabber
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/bin/Debug/net8.0/Data Grabber.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/bin/Debug/net8.0/Data Grabber.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.csproj.AssemblyReference.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.GeneratedMSBuildEditorConfig.editorconfig
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.AssemblyInfoInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.AssemblyInfo.cs
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.csproj.CoreCompileInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/refint/Data Grabber.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Apps/Data Grabber/obj/Debug/net8.0/Data Grabber.pdb

@@ -1,0 +1,10 @@
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/bin/Debug/net8.0/File.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/bin/Debug/net8.0/File.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/File.GeneratedMSBuildEditorConfig.editorconfig
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/File.AssemblyInfoInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/File.AssemblyInfo.cs
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/File.csproj.CoreCompileInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/File.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/File.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/refint/File.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/File/obj/Debug/net8.0/File.pdb

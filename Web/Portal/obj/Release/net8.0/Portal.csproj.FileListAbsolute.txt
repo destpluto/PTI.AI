@@ -1,0 +1,12 @@
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/bin/Release/net8.0/Portal.deps.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/bin/Release/net8.0/Portal.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/bin/Release/net8.0/Portal.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/Portal.GeneratedMSBuildEditorConfig.editorconfig
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/Portal.AssemblyInfoInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/Portal.AssemblyInfo.cs
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/Portal.csproj.CoreCompileInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/Portal.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/Portal.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/refint/Portal.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/Portal.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Web/Portal/obj/Release/net8.0/ref/Portal.dll

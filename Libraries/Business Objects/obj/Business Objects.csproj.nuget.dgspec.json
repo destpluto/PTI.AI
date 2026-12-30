@@ -1,0 +1,235 @@
+{
+  "format": 1,
+  "restore": {
+    "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/Business Objects.csproj": {}
+  },
+  "projects": {
+    "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/Business Objects.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/Business Objects.csproj",
+        "projectName": "Business Objects",
+        "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/Business Objects.csproj",
+        "packagesPath": "/home/cliff/.nuget/packages/",
+        "outputPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/cliff/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj": {
+                "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.116/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj",
+        "projectName": "ORM",
+        "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj",
+        "packagesPath": "/home/cliff/.nuget/packages/",
+        "outputPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/cliff/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj": {
+                "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "NHibernate": {
+              "target": "Package",
+              "version": "[5.5.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.116/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj",
+        "projectName": "Vars",
+        "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj",
+        "packagesPath": "/home/cliff/.nuget/packages/",
+        "outputPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/cliff/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "framework": "net8.0",
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.34, 8.0.34]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.116/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

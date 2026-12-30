@@ -1,6 +1,7 @@
 ﻿using System;
-using PTI.ORM.DataObjects;
-using PTI.ORM.BusinessObjects;
+using System.Linq;
+using NHibernate;
+using PTD.ORM;
 
 namespace PTD.Helpers
 {
@@ -8,14 +9,16 @@ namespace PTD.Helpers
     {
         public static string GetStateAbbrev(int stateID)
         {
-            DAOLState state = (DAOLState)DAOLState.SelectOne(stateID);
+            using ISession session = NHibernateHelper.OpenSession();
+            State state = session.Query<State>().FirstOrDefault(s => s.StateID == stateID);
             if (state == null)
                 return "Unspecified";
             return state.StateAbbrev;
         }
         public static string GetStateName(int stateID)
         {
-            DAOLState state = (DAOLState)DAOLState.SelectOne(stateID);
+            using ISession session = NHibernateHelper.OpenSession();
+            State state = session.Query<State>().FirstOrDefault(s => s.StateID == stateID);
             if (state == null)
                 return "Unspecified";
             return state.StateName;
@@ -23,16 +26,17 @@ namespace PTD.Helpers
 
         public static string GetCountryName(int countryID)
         {
-            DAOLCountry country = (DAOLCountry)DAOLCountry.SelectOne(countryID);
+            using ISession session = NHibernateHelper.OpenSession();
+            LCountry country = session.Query<LCountry>().FirstOrDefault(c => c.CountryId == countryID);
             if (country == null)
                 return "Unspecified";
-            return country.CountryName;
+            return country.CountryFullName;
         }
-
 
         public static string GetAttic(int attickID)
         {
-            DAOLAttic attic = (DAOLAttic)DAOLAttic.SelectOne(attickID);
+            using ISession session = NHibernateHelper.OpenSession();
+            LAttic attic = session.Query<LAttic>().FirstOrDefault(a => a.AtticId == attickID);
             if (attic == null)
                 return "None";
             return attic.AtticDesc;
@@ -40,35 +44,40 @@ namespace PTD.Helpers
 
         public static string GetBasement(int basementID)
         {
-            DAOLBasement basement = (DAOLBasement)DAOLBasement.SelectOne(basementID);
+            using ISession session = NHibernateHelper.OpenSession();
+            LBasement basement = session.Query<LBasement>().FirstOrDefault(b => b.BasementId == basementID);
             if (basement == null)
                 return "None";
             return basement.Basement;
         }
         public static string GetConstruction(int constructionID)
         {
-            DAOLExternalConst externalConst = (DAOLExternalConst)DAOLExternalConst.SelectOne(constructionID);
+            using ISession session = NHibernateHelper.OpenSession();
+            LExternalConst externalConst = session.Query<LExternalConst>().FirstOrDefault(e => e.ConstructionId == constructionID);
             if (externalConst == null)
                 return "None";
             return externalConst.Construction;
         }
         public static string GetBuildingUse(int buildingUseID)
         {
-            DAOLBldgUse bldgUse = (DAOLBldgUse)DAOLBldgUse.SelectOne(buildingUseID);
+            using ISession session = NHibernateHelper.OpenSession();
+            LBldgUse bldgUse = session.Query<LBldgUse>().FirstOrDefault(b => b.BldgUseId == buildingUseID);
             if (bldgUse == null)
                 return "None";
             return bldgUse.BldgUse;
         }
         public static string GetGarageType(int garageTypeID)
         {
-            DAOLGarage garage = (DAOLGarage)DAOLGarage.SelectOne(garageTypeID);
+            using ISession session = NHibernateHelper.OpenSession();
+            LGarage garage = session.Query<LGarage>().FirstOrDefault(g => g.GarageId == garageTypeID);
             if (garage == null)
                 return "None";
             return garage.GarageDesc;
         }
-        public static string GetClass(int garageTypeID)
+        public static string GetClass(int classId)
         {
-            DAOLPropertyClass propertyClass = (DAOLPropertyClass)DAOLPropertyClass.SelectOne(garageTypeID);
+            using ISession session = NHibernateHelper.OpenSession();
+            PropertyClass propertyClass = session.Query<PropertyClass>().FirstOrDefault(p => p.ClassID == classId);
             if (propertyClass == null)
                 return "Unknown";
 
@@ -83,34 +92,5 @@ namespace PTD.Helpers
                 returnClass = "0" + returnClass;
             return (returnClass.Substring(0, 1) + "-" + returnClass.Substring(1, 2));
         }
-        /*
-        if (this._classId != null)
-            {
-                DAOLPropertyClass propertyClass = (DAOLPropertyClass)DAOLPropertyClass.SelectOne(_classId);
-                _classDesc = propertyClass.ClassDesc;
-            }
-
-            if (this._townId != null)
-            {
-                DAOLTownship township = (DAOLTownship)DAOLTownship.SelectOne(_townId);
-                _township = township.TownshipName;
-            }
-
-            if (this.ResstypeId != null)
-            {
-                _resType = "MISSING DATA";
-
-                DAOLRestype restype = (DAOLRestype)DAOLRestype.SelectOne(this.ResstypeId);
-                if (restype != null)
-                    _resType = restype.RestypeDesc;
-            }
-
-            if (this.NeighborhoodId != null)
-            {
-                DAOLNeighborhood nbhd = (DAOLNeighborhood)DAOLNeighborhood.SelectOne(this.NeighborhoodId);
-                if (nbhd != null)
-                    _neighborhood = nbhd.NeighborhoodCode;
-            }
-            */
     }
 }

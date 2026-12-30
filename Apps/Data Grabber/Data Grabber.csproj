@@ -9,9 +9,10 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\Libraries\Database\Database.csproj" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.0" />
     <ProjectReference Include="..\..\Libraries\Helpers\Helpers.csproj" />
     <ProjectReference Include="..\..\Libraries\Vars\Vars.csproj" />
+    <ProjectReference Include="..\..\Libraries\ORM\ORM.csproj" />
   </ItemGroup>
 
 

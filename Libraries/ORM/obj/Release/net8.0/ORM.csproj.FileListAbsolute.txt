@@ -1,0 +1,16 @@
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/bin/Release/net8.0/ORM.deps.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/bin/Release/net8.0/ORM.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/bin/Release/net8.0/ORM.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/bin/Release/net8.0/Vars.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/bin/Release/net8.0/Vars.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.csproj.AssemblyReference.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.GeneratedMSBuildEditorConfig.editorconfig
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.AssemblyInfoInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.AssemblyInfo.cs
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.csproj.CoreCompileInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.csproj.Up2Date
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/refint/ORM.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ORM.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/Release/net8.0/ref/ORM.dll

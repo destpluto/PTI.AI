@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/cliff/solutions/PTI.AI/Libraries/ORM/ORM.csproj": {}
+    "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj": {}
   },
   "projects": {
-    "/home/cliff/solutions/PTI.AI/Libraries/ORM/ORM.csproj": {
+    "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/cliff/solutions/PTI.AI/Libraries/ORM/ORM.csproj",
+        "projectUniqueName": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj",
         "projectName": "ORM",
-        "projectPath": "/home/cliff/solutions/PTI.AI/Libraries/ORM/ORM.csproj",
+        "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/ORM.csproj",
         "packagesPath": "/home/cliff/.nuget/packages/",
-        "outputPath": "/home/cliff/solutions/PTI.AI/Libraries/ORM/obj/",
+        "outputPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/ORM/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/cliff/.nuget/NuGet/NuGet.Config"
@@ -20,7 +20,6 @@
           "net8.0"
         ],
         "sources": {
-          "/usr/lib64/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -28,8 +27,8 @@
             "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "/home/cliff/solutions/PTI.AI/Libraries/Vars/Vars.csproj": {
-                "projectPath": "/home/cliff/solutions/PTI.AI/Libraries/Vars/Vars.csproj"
+              "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj": {
+                "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj"
               }
             }
           }
@@ -44,7 +43,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -82,18 +81,18 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.116/PortableRuntimeIdentifierGraph.json"
         }
       }
     },
-    "/home/cliff/solutions/PTI.AI/Libraries/Vars/Vars.csproj": {
+    "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/cliff/solutions/PTI.AI/Libraries/Vars/Vars.csproj",
+        "projectUniqueName": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj",
         "projectName": "Vars",
-        "projectPath": "/home/cliff/solutions/PTI.AI/Libraries/Vars/Vars.csproj",
+        "projectPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/Vars.csproj",
         "packagesPath": "/home/cliff/.nuget/packages/",
-        "outputPath": "/home/cliff/solutions/PTI.AI/Libraries/Vars/obj/",
+        "outputPath": "/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Vars/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/cliff/.nuget/NuGet/NuGet.Config"
@@ -102,7 +101,6 @@
           "net8.0"
         ],
         "sources": {
-          "/usr/lib64/dotnet/library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -122,7 +120,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.100"
       },
       "frameworks": {
         "net8.0": {
@@ -154,7 +152,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/usr/lib64/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.116/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

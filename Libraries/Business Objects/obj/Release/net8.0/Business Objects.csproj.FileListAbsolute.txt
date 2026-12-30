@@ -1,0 +1,18 @@
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/bin/Release/net8.0/Business Objects.deps.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/bin/Release/net8.0/Business Objects.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/bin/Release/net8.0/Business Objects.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/bin/Release/net8.0/ORM.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/bin/Release/net8.0/Vars.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/bin/Release/net8.0/ORM.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/bin/Release/net8.0/Vars.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.csproj.AssemblyReference.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.GeneratedMSBuildEditorConfig.editorconfig
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.AssemblyInfoInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.AssemblyInfo.cs
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.csproj.CoreCompileInputs.cache
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.sourcelink.json
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business.72605A8A.Up2Date
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/refint/Business Objects.dll
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/Business Objects.pdb
+/media/NetShare/cliff/NextCloud/GitHub.AI/PTI.AI/Libraries/Business Objects/obj/Release/net8.0/ref/Business Objects.dll
